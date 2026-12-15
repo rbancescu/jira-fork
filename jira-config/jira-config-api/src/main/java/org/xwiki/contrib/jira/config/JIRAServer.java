@@ -46,6 +46,15 @@ public class JIRAServer
     @Unstable
     public static final String DATA_CENTER_DEPLOYMENT_TYPE = "datacenter";
 
+    /**
+     * The authentication type of the servers accessed anonymously, which has no settings. The configuration also
+     * stores it as an empty value.
+     *
+     * @since 11.2.0
+     */
+    @Unstable
+    public static final String NO_AUTHENTICATION_TYPE = "noAuth";
+
     private String id;
 
     private String url;

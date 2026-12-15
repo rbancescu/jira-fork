@@ -139,7 +139,7 @@ public class JIRAConfigClassDocumentConfigurationSource extends AbstractDocument
         ComponentManager componentManager = componentManagerProvider.get();
 
         JIRAServer jiraServer = null;
-        if (StringUtils.isEmpty(authType) || "noAuth".equals(authType)) {
+        if (StringUtils.isEmpty(authType) || JIRAServer.NO_AUTHENTICATION_TYPE.equals(authType)) {
             jiraServer = new JIRAServer(urlProperty.getValue(), idProperty.getValue(), null, deploymentType);
         } else {
             if (!componentManager.hasComponent(JIRAAuthenticatorFactory.class, authType)) {
